@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "EXSPEEDITE Freight Widgets — Zero-Dependency Embeddable Shadow DOM Trucking & Logistics Calculators"
+message: "If you embed or build upon these Shadow DOM freight web components, please cite this repository as below."
+type: software
+authors:
+  - family-names: "Elliott"
+    given-names: "Scott"
+    affiliation: "Exspeedite LLC"
+  - name: "Exspeedite LLC"
+    city: "Minneapolis"
+    region: "MN"
+    country: "US"
+    website: "https://exspeedite.com"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: "MIT"
+repository-code: "https://github.com/stjmelliott/exspeedite-freight-widgets"
+url: "https://exspeedite.com/widget-gallery"
+keywords:
+  - freight
+  - trucking
+  - logistics
+  - web-components
+  - shadow-dom
+  - tms
+  - edi-x12
+  - ifta
+  - supply-chain

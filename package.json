@@ -1,0 +1,31 @@
+{
+  "name": "@exspeedite/freight-widgets",
+  "version": "1.0.0",
+  "description": "Zero-dependency embeddable Shadow DOM freight & trucking calculator web components (IFTA, LFD demurrage, EDI X12, QBO $0-fee savings, Carrier Fraud Shield, Reefer Detention) - MIT licensed by EXSPEEDITE TMS.",
+  "type": "module",
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stjmelliott/exspeedite-freight-widgets.git"
+  },
+  "homepage": "https://exspeedite.com/widget-gallery",
+  "keywords": [
+    "freight",
+    "trucking",
+    "logistics",
+    "web-components",
+    "shadow-dom",
+    "tms",
+    "edi-x12",
+    "ifta",
+    "supply-chain",
+    "exspeedite"
+  ],
+  "author": "Exspeedite LLC <support@exspeedite.com> (https://exspeedite.com)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "publisher": {
+    "name": "EXSPEEDITE",
+    "legal_note": "Exspeedite is a Strong Tower company, carrier-built since 2008 (more than 18 years).",
+    "website": "https://exspeedite.com",
+    "gallery_url": "https://exspeedite.com/widget-gallery",
+    "contact_email": "info@exspeedite.com"
+  },
+  "updated_at": "2026-12-11",
+  "widget_count": 12,
+  "unified_loader": {
+    "script_url": "https://exspeedite.com/widgets/exspeedite-widgets-loader.js",
+    "byte_size": 5313,
+    "global_api": "window.ExspeediteWidgets",
+    "example_html": "<div data-exspeedite-widget=\"ifta-calculator\"></div>\n<script src=\"https://exspeedite.com/widgets/exspeedite-widgets-loader.js\" defer></script>",
+    "supported_aliases": {
+      "ifta-calculator": "ifta-km-litre",
+      "ifta": "ifta-km-litre",
+      "lfd": "lfd-perdiem",
+      "edi-decoder": "edi-x12-decoder",
+      "fsc": "diesel-fsc",
+      "broker": "broker-margin",
+      "short-haul": "short-haul-hos",
+      "scale-ticket": "scale-ticket-bushel",
+      "carrier-fraud": "carrier-fraud-check",
+      "driver-settlement": "driver-settlement-split",
+      "qbo": "qbo-fee-savings",
+      "reefer": "reefer-detention-lumper",
+      "mcp-live-status-badge": "mcp-status"
+    }
+  },
+  "architecture": {
+    "isolation": "Shadow DOM (open mode)",
+    "dependencies": "Zero external runtime dependencies",
+    "execution": "100% client-side (zero payload upload for calculators)",
+    "license": "Free to embed on logistics blogs, trucking association sites, brokerage portals, and educational resources with attribution link intact."
+  },
+  "widgets": [
+    {
+      "id": "lfd-perdiem",
+      "name": "Intermodal Last Free Day (LFD), Demurrage & Street-Turn Calculator",
+      "script_url": "https://exspeedite.com/widgets/lfd-perdiem-widget.js",
+      "mount_selector": "[data-exspeedite-widget=\"lfd-perdiem\"]",
+      "byte_size": 18525,
+      "category": "Intermodal & Drayage",
+      "target_persona": "Port drayage dispatchers, intermodal carriers, and container logistics managers",
+      "destination_url": "https://exspeedite.com/intermodal",
+      "embed_html": "<div data-exspeedite-widget=\"lfd-perdiem\"></div>\n<script src=\"https://exspeedite.com/widgets/lfd-perdiem-widget.js\" defer></script>"
+    },
+    {
+      "id": "ifta-km-litre",
+      "name": "U.S.–Canada IFTA Miles <-> Kilometres & US Gallons <-> Litres Converter",
+      "script_url": "https://exspeedite.com/widgets/ifta-km-litre-widget.js",
+      "mount_selector": "[data-exspeedite-widget=\"ifta-km-litre\"]",
+      "byte_size": 17944,
+      "category": "Cross-Border IFTA & Fuel Tax",
+      "target_persona": "U.S.–Canada cross-border fleets, safety/compliance managers, and IFTA tax preparers",
+      "destination_url": "https://exspeedite.com/ifta-canada-us-km-litre-tax-calculator",
+      "embed_html": "<div data-exspeedite-widget=\"ifta-km-litre\"></div>\n<script src=\"https://exspeedite.com/widgets/ifta-km-litre-widget.js\" defer></script>"
+    },
+    {
+      "id": "edi-x12-decoder",
+      "name": "Instant ANSI ASC X12 Freight EDI Segment Decoder (204/990/214/210/997/322)",
+      "script_url": "https://exspeedite.com/widgets/edi-x12-decoder-widget.js",
+      "mount_selector": "[data-exspeedite-widget=\"edi-x12-decoder\"]",
+      "byte_size": 24907,
+      "category": "Direct EDI & Integration",
+      "target_persona": "Freight IT administrators, EDI coordinators, carriers, and 3PL operations teams",
+      "destination_url": "https://exspeedite.com/edi-segment-check",
+      "embed_html": "<div data-exspeedite-widget=\"edi-x12-decoder\"></div>\n<script src=\"https://exspeedite.com/widgets/edi-x12-decoder-widget.js\" defer></script>"
+    },
+    {
+      "id": "diesel-fsc",
+      "name": "DOE Diesel Fuel Surcharge (FSC) Calculator",
+      "script_url": "https://exspeedite.com/widgets/diesel-fsc-widget.js",
+      "mount_selector": "[data-exspeedite-widget=\"diesel-fsc\"]",
+      "byte_size": 15954,
+      "category": "Dynamic Rating & Fuel Indexing",
+      "target_persona": "Trucking company owners, pricing analysts, dry van, reefer, and heavy-haul dispatchers",
+      "destination_url": "https://exspeedite.com/2026-us-diesel-fuel-surcharge-index-report",
+      "embed_html": "<div data-exspeedite-widget=\"diesel-fsc\"></div>\n<script src=\"https://exspeedite.com/widgets/diesel-fsc-widget.js\" defer></script>"
+    },
+    {
+      "id": "broker-margin",
+      "name": "Freight Broker Gross Margin & Detention Recovery Calculator",
+      "script_url": "https://exspeedite.com/widgets/broker-margin-widget.js",
+      "mount_selector": "[data-exspeedite-widget=\"broker-margin\"]",
+      "byte_size": 18266,
+      "category": "Freight Brokerage & Margin Shield",
+      "target_persona": "Freight brokers, 3PL account executives, and brokerage billing managers",
+      "destination_url": "https://exspeedite.com/broker-gross-margin-calculator",
+      "embed_html": "<div data-exspeedite-widget=\"broker-margin\"></div>\n<script src=\"https://exspeedite.com/widgets/broker-margin-widget.js\" defer></script>"
+    },
+    {
+      "id": "short-haul-hos",
+      "name": "FMCSA 150 Air-Mile Short-Haul HOS & Yard Spotter Eligibility Checker (49 CFR § 395.1(e)(1))",
+      "script_url": "https://exspeedite.com/widgets/short-haul-hos-widget.js",
+      "mount_selector": "[data-exspeedite-widget=\"short-haul-hos\"]",
+      "byte_size": 18539,
+      "category": "Short-Haul, 53' Drop-Trailer Pool & Yard Spotter",
+      "target_persona": "Dedicated shuttle fleets, regional carriers, yard spotter supervisors, and DOT safety directors",
+      "destination_url": "https://exspeedite.com/trailer-yard-inventory-staging-tracker",
+      "embed_html": "<div data-exspeedite-widget=\"short-haul-hos\"></div>\n<script src=\"https://exspeedite.com/widgets/short-haul-hos-widget.js\" defer></script>"
+    },
+    {
+      "id": "scale-ticket-bushel",
+      "name": "USDA Grain Bushel, Aggregates Tonnage & Dockage Protection Calculator",
+      "script_url": "https://exspeedite.com/widgets/scale-ticket-bushel-widget.js",
+      "mount_selector": "[data-exspeedite-widget=\"scale-ticket-bushel\"]",
+      "byte_size": 20597,
+      "category": "Bulk Ag, Grain & Scale Ticket Vision OCR",
+      "target_persona": "Hopper-bottom grain haulers, aggregates dump fleets, and bulk agricultural carriers",
+      "destination_url": "https://exspeedite.com/scale-ticket-vision-ocr-unit-rating",
+      "embed_html": "<div data-exspeedite-widget=\"scale-ticket-bushel\"></div>\n<script src=\"https://exspeedite.com/widgets/scale-ticket-bushel-widget.js\" defer></script>"
+    },
+    {
+      "id": "carrier-fraud-check",
+      "name": "10-Point Carrier Onboarding Fraud Score & Write-Back Gate Simulator",
+      "script_url": "https://exspeedite.com/widgets/carrier-fraud-check-widget.js",
+      "mount_selector": "[data-exspeedite-widget=\"carrier-fraud-check\"]",
+      "byte_size": 15818,
+      "category": "Carrier Compliance & AI Fraud Shield",
+      "target_persona": "Brokerage carrier-compliance teams, risk managers, and freight fraud investigators",
+      "destination_url": "https://exspeedite.com/carrier-fraud-shield-zero-login-onboarding",
+      "embed_html": "<div data-exspeedite-widget=\"carrier-fraud-check\"></div>\n<script src=\"https://exspeedite.com/widgets/carrier-fraud-check-widget.js\" defer></script>"
+    },
+    {
+      "id": "driver-settlement-split",
+      "name": "Driver Settlement & Payroll Split Estimator",
+      "script_url": "https://exspeedite.com/widgets/driver-settlement-split-widget.js",
+      "mount_selector": "[data-exspeedite-widget=\"driver-settlement-split\"]",
+      "byte_size": 19653,
+      "category": "Driver Settlements & Owner-Operator Payroll",
+      "target_persona": "Fleet payroll managers, owner-operators, and trucking company controllers",
+      "destination_url": "https://exspeedite.com/driver-settlement-payroll-split-calculator",
+      "embed_html": "<div data-exspeedite-widget=\"driver-settlement-split\"></div>\n<script src=\"https://exspeedite.com/widgets/driver-settlement-split-widget.js\" defer></script>"
+    },
+    {
+      "id": "mcp-live-status-badge",
+      "name": "EXSPEEDITE Live MCP & A2A v1.0 Status Badge",
+      "script_url": "https://exspeedite.com/widgets/mcp-live-status-badge.js",
+      "mount_selector": "[data-exspeedite-widget=\"mcp-status\"]",
+      "byte_size": 3372,
+      "category": "Agentic Protocol Telemetry",
+      "target_persona": "Logistics AI engineers, MCP/A2A integrators, and developer portals",
+      "destination_url": "https://exspeedite.com/mcp-card",
+      "embed_html": "<div data-exspeedite-widget=\"mcp-status\"></div>\n<script src=\"https://exspeedite.com/widgets/mcp-live-status-badge.js\" async></script>"
+    },
+    {
+      "id": "qbo-fee-savings",
+      "name": "QuickBooks Online $0-Fee Online Payment Link Savings Calculator",
+      "script_url": "https://exspeedite.com/widgets/qbo-fee-savings-widget.js",
+      "mount_selector": "[data-exspeedite-widget=\"qbo-fee-savings\"]",
+      "byte_size": 13873,
+      "category": "Touchless Billing & QuickBooks Online Sync",
+      "target_persona": "Trucking company controllers, AR billing managers, and freight brokerages using QuickBooks Online",
+      "destination_url": "https://exspeedite.com/qbo-zero-fee-payments",
+      "embed_html": "<div data-exspeedite-widget=\"qbo-fee-savings\"></div>\n<script src=\"https://exspeedite.com/widgets/qbo-fee-savings-widget.js\" defer></script>"
+    },
+    {
+      "id": "reefer-detention-lumper",
+      "name": "Reefer Pre-Cool, Cold-Storage Detention & Lumper Recovery Calculator",
+      "script_url": "https://exspeedite.com/widgets/reefer-detention-lumper-widget.js",
+      "mount_selector": "[data-exspeedite-widget=\"reefer-detention-lumper\"]",
+      "byte_size": 14128,
+      "category": "Reefer Cold-Chain & CheckPoint GPS Proof Packets",
+      "target_persona": "Refrigerated carriers, produce/protein haulers, and cold-chain dispatch operations",
+      "destination_url": "https://exspeedite.com/case-math",
+      "embed_html": "<div data-exspeedite-widget=\"reefer-detention-lumper\"></div>\n<script src=\"https://exspeedite.com/widgets/reefer-detention-lumper-widget.js\" defer></script>"
+    }
+  ]
+}
