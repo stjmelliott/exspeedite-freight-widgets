@@ -27,6 +27,9 @@
     "reefer-detention-lumper": "reefer-detention-lumper-widget.js",
     "drop-trailer-detention": "drop-trailer-detention-widget.js",
     "lane-quote-blast": "lane-quote-blast-widget.js",
+    "edi-van-savings": "edi-van-savings-widget.js",
+    "chassis-pool-reconcile": "chassis-pool-reconcile-widget.js",
+    "direct-to-load-time-saved": "direct-to-load-time-saved-widget.js",
     "mcp-status": "mcp-live-status-badge.js"
   };
 
@@ -56,6 +59,12 @@
     "yard-detention": "drop-trailer-detention",
     "spot-quote": "lane-quote-blast",
     "lane-margin": "lane-quote-blast",
+    "edi-savings": "edi-van-savings",
+    "van-calculator": "edi-van-savings",
+    "chassis-perdiem": "chassis-pool-reconcile",
+    "chassis-calculator": "chassis-pool-reconcile",
+    "direct-to-load": "direct-to-load-time-saved",
+    "dispatch-time-saved": "direct-to-load-time-saved",
     "mcp-live-status-badge": "mcp-status",
     "mcp-badge": "mcp-status"
   };

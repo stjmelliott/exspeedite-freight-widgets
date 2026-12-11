@@ -8,10 +8,10 @@
     "contact_email": "info@exspeedite.com"
   },
   "updated_at": "2026-12-11",
-  "widget_count": 14,
+  "widget_count": 17,
   "unified_loader": {
     "script_url": "https://exspeedite.com/widgets/exspeedite-widgets-loader.js",
-    "byte_size": 5604,
+    "byte_size": 6081,
     "global_api": "window.ExspeediteWidgets",
     "example_html": "<div data-exspeedite-widget=\"ifta-calculator\"></div>\n<script src=\"https://exspeedite.com/widgets/exspeedite-widgets-loader.js\" defer></script>",
     "supported_aliases": {
@@ -31,6 +31,12 @@
       "yard-detention": "drop-trailer-detention",
       "spot-quote": "lane-quote-blast",
       "lane-margin": "lane-quote-blast",
+      "edi-savings": "edi-van-savings",
+      "van-calculator": "edi-van-savings",
+      "chassis-perdiem": "chassis-pool-reconcile",
+      "chassis-calculator": "chassis-pool-reconcile",
+      "direct-to-load": "direct-to-load-time-saved",
+      "dispatch-time-saved": "direct-to-load-time-saved",
       "mcp-live-status-badge": "mcp-status"
     }
   },
@@ -194,6 +200,39 @@
       "target_persona": "Freight brokers, hybrid asset/3PL dispatchers, pricing desks, and carrier sales reps",
       "destination_url": "https://exspeedite.com/hybrid-3pl-asset-tms",
       "embed_html": "<div data-exspeedite-widget=\"lane-quote-blast\"></div>\n<script src=\"https://exspeedite.com/widgets/lane-quote-blast-widget.js\" defer></script>"
+    },
+    {
+      "id": "edi-van-savings",
+      "name": "EDI VAN Elimination Savings Calculator (3-Year ROI)",
+      "script_url": "https://exspeedite.com/widgets/edi-van-savings-widget.js",
+      "mount_selector": "[data-exspeedite-widget=\"edi-van-savings\"]",
+      "byte_size": 14510,
+      "category": "Direct AS2 / SFTP & Partner API Webhooks",
+      "target_persona": "Freight IT directors, EDI coordinators, 3PL brokerages, and intermodal carriers",
+      "destination_url": "https://exspeedite.com/partner-api-webhooks",
+      "embed_html": "<div data-exspeedite-widget=\"edi-van-savings\"></div>\n<script src=\"https://exspeedite.com/widgets/edi-van-savings-widget.js\" defer></script>"
+    },
+    {
+      "id": "chassis-pool-reconcile",
+      "name": "Intermodal Chassis Per-Diem & Street-Turn Savings Calculator",
+      "script_url": "https://exspeedite.com/widgets/chassis-pool-reconcile-widget.js",
+      "mount_selector": "[data-exspeedite-widget=\"chassis-pool-reconcile\"]",
+      "byte_size": 15573,
+      "category": "Drayage Watch & IEP Chassis Pool Reconciliation",
+      "target_persona": "Port drayage carriers, intermodal operations managers, and IEP chassis pool auditors",
+      "destination_url": "https://exspeedite.com/yard-spotter-drayage",
+      "embed_html": "<div data-exspeedite-widget=\"chassis-pool-reconcile\"></div>\n<script src=\"https://exspeedite.com/widgets/chassis-pool-reconcile-widget.js\" defer></script>"
+    },
+    {
+      "id": "direct-to-load-time-saved",
+      "name": "Dispatcher Keystroke & Direct-to-Load Time-Saved Calculator",
+      "script_url": "https://exspeedite.com/widgets/direct-to-load-time-saved-widget.js",
+      "mount_selector": "[data-exspeedite-widget=\"direct-to-load-time-saved\"]",
+      "byte_size": 14589,
+      "category": "Fast Dispatch & Direct-to-Load Velocity",
+      "target_persona": "VP of Operations, dispatch managers, hybrid 3PL & asset carrier leadership",
+      "destination_url": "https://exspeedite.com/hybrid-3pl-asset-tms",
+      "embed_html": "<div data-exspeedite-widget=\"direct-to-load-time-saved\"></div>\n<script src=\"https://exspeedite.com/widgets/direct-to-load-time-saved-widget.js\" defer></script>"
     }
   ]
 }
