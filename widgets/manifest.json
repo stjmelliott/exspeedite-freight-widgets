@@ -8,10 +8,10 @@
     "contact_email": "info@exspeedite.com"
   },
   "updated_at": "2026-12-11",
-  "widget_count": 17,
+  "widget_count": 19,
   "unified_loader": {
     "script_url": "https://exspeedite.com/widgets/exspeedite-widgets-loader.js",
-    "byte_size": 6081,
+    "byte_size": 6408,
     "global_api": "window.ExspeediteWidgets",
     "example_html": "<div data-exspeedite-widget=\"ifta-calculator\"></div>\n<script src=\"https://exspeedite.com/widgets/exspeedite-widgets-loader.js\" defer></script>",
     "supported_aliases": {
@@ -37,6 +37,10 @@
       "chassis-calculator": "chassis-pool-reconcile",
       "direct-to-load": "direct-to-load-time-saved",
       "dispatch-time-saved": "direct-to-load-time-saved",
+      "lumper-recovery": "lumper-accessorial-leak",
+      "tonu-calculator": "lumper-accessorial-leak",
+      "deadhead-calculator": "empty-deadhead-cost",
+      "backhaul-breakeven": "empty-deadhead-cost",
       "mcp-live-status-badge": "mcp-status"
     }
   },
@@ -233,6 +237,28 @@
       "target_persona": "VP of Operations, dispatch managers, hybrid 3PL & asset carrier leadership",
       "destination_url": "https://exspeedite.com/hybrid-3pl-asset-tms",
       "embed_html": "<div data-exspeedite-widget=\"direct-to-load-time-saved\"></div>\n<script src=\"https://exspeedite.com/widgets/direct-to-load-time-saved-widget.js\" defer></script>"
+    },
+    {
+      "id": "lumper-accessorial-leak",
+      "name": "Unbilled Lumper, Layover & TONU Revenue Recovery Calculator",
+      "script_url": "https://exspeedite.com/widgets/lumper-accessorial-leak-widget.js",
+      "mount_selector": "[data-exspeedite-widget=\"lumper-accessorial-leak\"]",
+      "byte_size": 14642,
+      "category": "Pre-Billing Margin Shield & Accessorial Recovery",
+      "target_persona": "Reefer grocery fleets, dry van regional carriers, 3PL brokerages, and AR billing managers",
+      "destination_url": "https://exspeedite.com/case-math",
+      "embed_html": "<div data-exspeedite-widget=\"lumper-accessorial-leak\"></div>\n<script src=\"https://exspeedite.com/widgets/lumper-accessorial-leak-widget.js\" defer></script>"
+    },
+    {
+      "id": "empty-deadhead-cost",
+      "name": "Empty / Deadhead Mile Cost & Backhaul Breakeven Calculator",
+      "script_url": "https://exspeedite.com/widgets/empty-deadhead-cost-widget.js",
+      "mount_selector": "[data-exspeedite-widget=\"empty-deadhead-cost\"]",
+      "byte_size": 15250,
+      "category": "Fleet Utilization & Backhaul Economics",
+      "target_persona": "Asset carrier fleet owners, regional dispatch managers, and load planners",
+      "destination_url": "https://exspeedite.com/compare-live",
+      "embed_html": "<div data-exspeedite-widget=\"empty-deadhead-cost\"></div>\n<script src=\"https://exspeedite.com/widgets/empty-deadhead-cost-widget.js\" defer></script>"
     }
   ]
 }

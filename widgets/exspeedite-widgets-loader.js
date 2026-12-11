@@ -30,6 +30,8 @@
     "edi-van-savings": "edi-van-savings-widget.js",
     "chassis-pool-reconcile": "chassis-pool-reconcile-widget.js",
     "direct-to-load-time-saved": "direct-to-load-time-saved-widget.js",
+    "lumper-accessorial-leak": "lumper-accessorial-leak-widget.js",
+    "empty-deadhead-cost": "empty-deadhead-cost-widget.js",
     "mcp-status": "mcp-live-status-badge.js"
   };
 
@@ -65,6 +67,10 @@
     "chassis-calculator": "chassis-pool-reconcile",
     "direct-to-load": "direct-to-load-time-saved",
     "dispatch-time-saved": "direct-to-load-time-saved",
+    "lumper-recovery": "lumper-accessorial-leak",
+    "tonu-calculator": "lumper-accessorial-leak",
+    "deadhead-calculator": "empty-deadhead-cost",
+    "backhaul-breakeven": "empty-deadhead-cost",
     "mcp-live-status-badge": "mcp-status",
     "mcp-badge": "mcp-status"
   };

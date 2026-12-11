@@ -1,6 +1,6 @@
 {
   "name": "@exspeedite/freight-widgets",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Zero-dependency embeddable Shadow DOM freight & trucking calculator web components (IFTA, LFD demurrage, EDI X12, QBO $0-fee savings, Carrier Fraud Shield, Reefer Detention) - MIT licensed by EXSPEEDITE TMS.",
   "type": "module",
   "scripts": {
