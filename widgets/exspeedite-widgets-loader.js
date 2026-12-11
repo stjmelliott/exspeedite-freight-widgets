@@ -25,6 +25,8 @@
     "driver-settlement-split": "driver-settlement-split-widget.js",
     "qbo-fee-savings": "qbo-fee-savings-widget.js",
     "reefer-detention-lumper": "reefer-detention-lumper-widget.js",
+    "drop-trailer-detention": "drop-trailer-detention-widget.js",
+    "lane-quote-blast": "lane-quote-blast-widget.js",
     "mcp-status": "mcp-live-status-badge.js"
   };
 
@@ -50,6 +52,10 @@
     "qbo-savings": "qbo-fee-savings",
     "reefer": "reefer-detention-lumper",
     "reefer-detention": "reefer-detention-lumper",
+    "drop-trailer": "drop-trailer-detention",
+    "yard-detention": "drop-trailer-detention",
+    "spot-quote": "lane-quote-blast",
+    "lane-margin": "lane-quote-blast",
     "mcp-live-status-badge": "mcp-status",
     "mcp-badge": "mcp-status"
   };

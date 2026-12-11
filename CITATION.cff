@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "EXSPEEDITE Freight Widgets — Zero-Dependency Embeddable Shadow DOM Trucking & Logistics Calculators"
+title: "EXSPEEDITE Freight Widgets ï¿½ Zero-Dependency Embeddable Shadow DOM Trucking & Logistics Calculators"
 message: "If you embed or build upon these Shadow DOM freight web components, please cite this repository as below."
 type: software
 authors:
@@ -11,7 +11,7 @@ authors:
     region: "MN"
     country: "US"
     website: "https://exspeedite.com"
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-11"
 license: "MIT"
 repository-code: "https://github.com/stjmelliott/exspeedite-freight-widgets"

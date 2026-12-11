@@ -8,10 +8,10 @@
     "contact_email": "info@exspeedite.com"
   },
   "updated_at": "2026-12-11",
-  "widget_count": 12,
+  "widget_count": 14,
   "unified_loader": {
     "script_url": "https://exspeedite.com/widgets/exspeedite-widgets-loader.js",
-    "byte_size": 5313,
+    "byte_size": 5604,
     "global_api": "window.ExspeediteWidgets",
     "example_html": "<div data-exspeedite-widget=\"ifta-calculator\"></div>\n<script src=\"https://exspeedite.com/widgets/exspeedite-widgets-loader.js\" defer></script>",
     "supported_aliases": {
@@ -27,6 +27,10 @@
       "driver-settlement": "driver-settlement-split",
       "qbo": "qbo-fee-savings",
       "reefer": "reefer-detention-lumper",
+      "drop-trailer": "drop-trailer-detention",
+      "yard-detention": "drop-trailer-detention",
+      "spot-quote": "lane-quote-blast",
+      "lane-margin": "lane-quote-blast",
       "mcp-live-status-badge": "mcp-status"
     }
   },
@@ -168,6 +172,28 @@
       "target_persona": "Refrigerated carriers, produce/protein haulers, and cold-chain dispatch operations",
       "destination_url": "https://exspeedite.com/case-math",
       "embed_html": "<div data-exspeedite-widget=\"reefer-detention-lumper\"></div>\n<script src=\"https://exspeedite.com/widgets/reefer-detention-lumper-widget.js\" defer></script>"
+    },
+    {
+      "id": "drop-trailer-detention",
+      "name": "53' Drop-Trailer Pool & Yard Spotter Detention Calculator",
+      "script_url": "https://exspeedite.com/widgets/drop-trailer-detention-widget.js",
+      "mount_selector": "[data-exspeedite-widget=\"drop-trailer-detention\"]",
+      "byte_size": 18312,
+      "category": "53' Drop-Trailer Pool & Yard Spotter Suite",
+      "target_persona": "Dedicated shuttle fleets, drop-and-hook regional carriers, and yard spotter supervisors",
+      "destination_url": "https://exspeedite.com/yard-spotter-drayage",
+      "embed_html": "<div data-exspeedite-widget=\"drop-trailer-detention\"></div>\n<script src=\"https://exspeedite.com/widgets/drop-trailer-detention-widget.js\" defer></script>"
+    },
+    {
+      "id": "lane-quote-blast",
+      "name": "Spot Quote & Carrier Lane Rate Margin Calculator",
+      "script_url": "https://exspeedite.com/widgets/lane-quote-blast-widget.js",
+      "mount_selector": "[data-exspeedite-widget=\"lane-quote-blast\"]",
+      "byte_size": 17625,
+      "category": "Hybrid 3PL + Asset TMS & CRM Spot Quote AI",
+      "target_persona": "Freight brokers, hybrid asset/3PL dispatchers, pricing desks, and carrier sales reps",
+      "destination_url": "https://exspeedite.com/hybrid-3pl-asset-tms",
+      "embed_html": "<div data-exspeedite-widget=\"lane-quote-blast\"></div>\n<script src=\"https://exspeedite.com/widgets/lane-quote-blast-widget.js\" defer></script>"
     }
   ]
 }
